@@ -205,7 +205,7 @@ def main():
               all((guard_dir / n).is_file() for n in prompt_files)
               and "DSHPRO_ROUTE = " in hook_src
               and "@@DSHPRO_ROUTE@@" not in hook_src
-              and "按用户原始问题" in hook_src)
+              and "请直接补齐本轮对应的工具调用或完整工程交付" in hook_src)
 
         hook_py = guard_dir / "cb_guard_hook.py"
         # Cold start refusal (no user turn, no tool call) stays silent
